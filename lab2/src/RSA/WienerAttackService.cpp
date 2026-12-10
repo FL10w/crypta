@@ -41,6 +41,7 @@ WienerAttackResult WienerAttackService::attack(const BigInteger& n, const BigInt
         BigInteger phi = edMinusOne / k;
         BigInteger sumPQ = n - phi + 1;
         BigInteger discriminant = sumPQ * sumPQ - 4 * n;
+        e/n =4
 
         if (discriminant < 0) continue;
 
